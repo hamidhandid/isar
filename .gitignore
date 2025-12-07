@@ -55,6 +55,9 @@ build/
 **/ios/ServiceDefinitions.json
 **/ios/Runner/GeneratedPluginRegistrant.*
 
+# Rust related
+target/
+
 # macOS
 **/macos/Flutter/GeneratedPluginRegistrant.swift
 **/ephemeral
